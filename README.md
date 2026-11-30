@@ -54,13 +54,6 @@ AI와 풀스택 개발을 공부하는 예비 개발자입니다.
 - **주요 기능:** 부품 탐색, 직접·추천·AI 견적, 장바구니·주문, 회원·배송지 및 관리자 기능
 - \[현대이지웰\] JAVA 풀스택 개발자 아카데미 8회차 최종과제
 
-### [Regression Analysis with R](https://github.com/SiH0215/statex77-murder-regression)
-
-R의 `state.x77`을 활용한 미국 주별 살인율 다중회귀분석 학습 프로젝트입니다.
-
-- 설명변수 검토, AIC·수정결정계수 비교, VIF 및 잔차 분석
-- 원본 분석 코드와 최종 모형 재현 코드 정리
-
 ---
 
 <div align="center">
