@@ -2,7 +2,7 @@
 
 # SiH | AI Developer
 
-**LLM Applications · RAG · Full-Stack Development**
+**LLM Applications · Full-Stack Development**
 
 
 </div>
