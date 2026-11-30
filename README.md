@@ -53,7 +53,7 @@ AI와 풀스택 개발을 공부하는 예비 개발자입니다.
 - **주요 기능:** 부품 탐색, 직접·추천·AI 견적, 장바구니·주문, 회원·배송지 및 관리자 기능
 - \[현대이지웰\] JAVA 풀스택 개발자 아카데미 8회차 최종과제
 
-### [미국 50개 주 살인율 다중회귀분석](https://github.com/SiH0215/statex77-murder-regression)
+### [Multiple Regression Analysis with R - 미국 50개주 살인율 예측](https://github.com/SiH0215/statex77-murder-regression)
 
 R 내장 데이터 `state.x77`로 미국 50개 주의 살인율과 인구·교육·소득 등 주별 지표의 관계를 분석한 프로젝트입니다.
 
