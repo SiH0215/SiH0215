@@ -54,14 +54,6 @@ AI와 풀스택 개발을 공부하는 예비 개발자입니다.
 - **주요 기능:** 부품 탐색, 직접·추천·AI 견적, 장바구니·주문, 회원·배송지 및 관리자 기능
 - \[현대이지웰\] JAVA 풀스택 개발자 아카데미 8회차 최종과제
 
-### [LangChain Study — RAG & Agents](https://github.com/SiH0215/langchain-study)
-
-LangChain을 활용한 LLM 애플리케이션 구성 요소를 단계별로 구현한 학습 저장소입니다.
-
-- Gemini 모델 연동, Prompt / Runnable / 구조화 출력 실습
-- 문서 검색과 기본 RAG, **History-Aware RAG** 비교
-- 대화 기록 관리, Tool 및 Agent 호출 예제
-
 ### [Regression Analysis with R](https://github.com/SiH0215/statex77-murder-regression)
 
 R의 `state.x77`을 활용한 미국 주별 살인율 다중회귀분석 학습 프로젝트입니다.
