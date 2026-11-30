@@ -4,7 +4,6 @@
 
 **LLM Applications · RAG · Full-Stack Development**
 
-[Projects](#featured-projects) · [Tech Stack](#tech-stack) · [GitHub](https://github.com/SiH0215)
 
 </div>
 
