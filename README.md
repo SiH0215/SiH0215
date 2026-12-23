@@ -37,6 +37,13 @@ AI와 풀스택 개발을 공부하는 예비 개발자입니다.
 
 ## Featured Projects
 
+### [El Sia — 로컬 LLM 기반 AI 컴패니언](https://github.com/SiH0215/Sia-LLM)
+
+이전 대화를 기억하고 사용자와의 관계와 기분에 따라 반응이 달라지는 데스크톱 AI 컴패니언입니다.
+
+- **기술 스택:** Python, PySide6, Gemma 4 12B, llama.cpp, SQLite, Mem0
+- **주요 기능:** 장기 기억과 대화 기록 검색, 관계·기분 지표, 대화 흐름과 시간대에 따른 자율 발화
+
 ### [Multiple Regression Analysis with R - 미국 50개주 살인율 예측](https://github.com/SiH0215/statex77-murder-regression)
 
 R 내장 데이터 `state.x77`로 미국 50개 주의 살인율과 인구·교육·소득 등 주별 지표의 관계를 분석한 프로젝트입니다.
